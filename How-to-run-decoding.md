@@ -1,5 +1,3 @@
-# How to run decoding
-
 Make sure you set up [gsutil](https://cloud.google.com/storage/docs/gsutil_install#linux) first. You should be able to run `gsutil ls gs://247-podcast-data` without any errors.
 
 ## Set up
