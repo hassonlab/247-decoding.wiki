@@ -2,6 +2,8 @@ Make sure you set up [gsutil](https://cloud.google.com/storage/docs/gsutil_insta
 
 ## Set up
 
+This should be done on a cluster, so `ssh` first.
+
 ```
 git clone git@github.com:hassonlab/247-decoding.git
 cd 247-decoding
